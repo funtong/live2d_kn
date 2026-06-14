@@ -1,0 +1,5 @@
+headers = Live2DCubismCore.h
+headerFilter = Live2DCubismCore.h
+
+compilerOpts = -I${PRECOMPILED}/include
+linkerOpts = -L${PRECOMPILED}/lib -lLive2DCubismCore

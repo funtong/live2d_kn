@@ -1,0 +1,9 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+*.kotlin_module
+
+gradle/wrapper/gradle-wrapper.jar
+
+*.log

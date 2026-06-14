@@ -1,0 +1,5 @@
+headers = live2d_wrapper.h
+headerFilter = live2d_wrapper.h
+
+compilerOpts = -I${PRECOMPILED}/include -DGLEW_STATIC -DGLFW_INCLUDE_NONE ${CSM_TARGET}
+linkerOpts = -L${PRECOMPILED}/lib -llive2d_wrapper -lFramework -lGLEW -lglfw3 -lLive2DCubismCore

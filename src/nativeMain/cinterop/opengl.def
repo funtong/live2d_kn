@@ -1,0 +1,5 @@
+headers = GL/kn_gl_mingw.h
+headerFilter = GL/kn_gl_mingw.h
+
+compilerOpts = -Iprecompiled/win/include
+linkerOpts = -Lprecompiled/win/lib -lopengl32 -lgdi32 -luser32 -lkernel32 -lshell32

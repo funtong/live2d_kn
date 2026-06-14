@@ -1,0 +1,5 @@
+headers = ${GL_HEADER}
+headerFilter = ${GL_HEADER}
+
+compilerOpts = -I${PRECOMPILED}/include
+linkerOpts = -L${PRECOMPILED}/lib ${PLATFORM_FLAGS}

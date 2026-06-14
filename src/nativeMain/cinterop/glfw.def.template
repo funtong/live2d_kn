@@ -1,0 +1,5 @@
+headers = GLFW/glfw3.h
+headerFilter = GLFW/*
+
+compilerOpts = -I${PRECOMPILED}/include -DGLFW_INCLUDE_NONE
+linkerOpts = -L${PRECOMPILED}/lib -lglfw3 ${PLATFORM_FLAGS}
