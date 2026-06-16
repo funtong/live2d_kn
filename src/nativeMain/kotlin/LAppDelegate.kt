@@ -1,6 +1,7 @@
 @file:OptIn(kotlinx.cinterop.ExperimentalForeignApi::class)
 
 import live2d.*
+import glfw.*
 import kotlinx.cinterop.*
 
 /**
@@ -33,6 +34,9 @@ class LAppDelegate private constructor() {
             LAppPal.printLogLn("Can't initialize GLFW")
             return false
         }
+
+        glfwWindowHint(GLFW_DECORATED, GLFW_FALSE)
+        glfwWindowHint(GLFW_TRANSPARENT_FRAMEBUFFER, GLFW_TRUE)
 
         window = live2d_glfw_create_window(windowWidth, windowHeight, "Live2D Demo (Kotlin/Native)")
         if (window == null) {
@@ -91,7 +95,7 @@ class LAppDelegate private constructor() {
             LAppPal.updateTime()
 
             // Clear screen
-            live2d_gl_clear(0.0f, 0.0f, 0.0f, 1.0f)
+            live2d_gl_clear(0.0f, 0.0f, 0.0f, 0.0f)
 
             // Render sprites + model via LAppView
             LAppView.getInstance().render()
