@@ -173,6 +173,11 @@ void live2d_release_stale_render_textures(void);
 float live2d_get_canvas_width(int64_t modelPtr);
 
 /**
+ * Get model canvas height.
+ */
+float live2d_get_canvas_height(int64_t modelPtr);
+
+/**
  * Get model opacity.
  */
 float live2d_get_opacity(int64_t modelPtr);

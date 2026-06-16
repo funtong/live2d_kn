@@ -163,6 +163,24 @@ class LAppModel {
     }
 
     /**
+     * Get the model canvas height.
+     */
+    fun getCanvasHeight(): Float {
+        if (!loaded) return 1.0f
+        return live2d_get_canvas_height(modelPtr)
+    }
+
+    /**
+     * Get the model aspect ratio (width / height).
+     */
+    fun getAspectRatio(): Float {
+        if (!loaded) return 1.0f
+        val h = getCanvasHeight()
+        if (h == 0.0f) return 1.0f
+        return getCanvasWidth() / h
+    }
+
+    /**
      * Get the model opacity.
      */
     fun getOpacity(): Float {
