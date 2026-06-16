@@ -1,5 +1,0 @@
-headers = GLFW/glfw3.h
-headerFilter = GLFW/*
-
-compilerOpts = -Iprecompiled/win/include -DGLFW_INCLUDE_NONE
-linkerOpts = -Lprecompiled/win/lib -lglfw3 -lopengl32 -lgdi32 -luser32 -lkernel32 -lshell32
